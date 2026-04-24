@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { -webkit-tap-highlight-color: transparent; }
+
+body {
+  margin: 0;
+  background: #0a0a0f;
+  font-family: 'Space Grotesk', -apple-system, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
